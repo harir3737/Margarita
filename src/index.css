@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+    --color-primary: var(--primary);
+    --color-primary-dark: var(--primary-dark);
+
+    --color-bg-body: var(--bg-body);
+    --color-bg-sidebar: var(--bg-sidebar);
+    --color-bg-card: var(--bg-card);
+    --color-bg-column: var(--bg-column);
+
+    --color-bg-input: var(--bg-input);
+
+    --color-text-primary: var(--text-primary);
+    --color-text-secondary: var(--text-secondary);
+    --color-text-muted: var(--text-muted);
+
+    --color-border: var(--border);
+
+    /* Specific sidebar active colors */
+    --color-sidebar-active-bg: var(--sidebar-active-bg);
+    --color-sidebar-active-text: var(--sidebar-active-text);
+}
+
+:root {
+    /* Light Theme - Soft, Minimal, Modern Productivity */
+    --primary: #3B82F6;
+    /* Calm, trustworthy blue */
+    --primary-dark: #2563EB;
+
+    --bg-body: #F5F7FB;
+    /* Soft bluish-gray */
+    --bg-sidebar: #EEF1F7;
+    /* Slightly darker than body */
+    --bg-card: #FFFFFF;
+    /* Pure white */
+    --bg-column: #FFFFFF;
+    /* Pure white or near-white */
+    --bg-input: #F9FAFB;
+
+    --text-primary: #1F2937;
+    /* Dark blue-gray */
+    --text-secondary: #6B7280;
+    /* Muted gray */
+    --text-muted: #9CA3AF;
+    /* Light gray */
+
+    --border: #E5E7EB;
+    /* Light gray border */
+
+    --sidebar-active-bg: #DCE7FF;
+    --sidebar-active-text: #2F3A5F;
+}
+
+.dark {
+    /* Google AI Dark Mode Inspiration - Deep Navy/Black */
+    --primary: #8ab4f8;
+    /* Google Blue 100 */
+    --primary-dark: #669df6;
+
+    --bg-body: #0b0f19;
+    /* Deep navy almost black */
+    --bg-sidebar: #0b0f19;
+    /* Seamless sidebar */
+    --bg-card: #13161f;
+    /* Slightly lighter surface */
+    --bg-column: #13161f;
+    --bg-input: #1e2330;
+
+    --text-primary: #eaeaea;
+    /* High contrast white */
+    --text-secondary: #94a3b8;
+    /* Cool gray */
+    --text-muted: #64748b;
+
+    --border: #2e3648;
+    /* Subtle blue-grey border */
+
+    --sidebar-active-bg: #1e2330;
+    /* Highlighted state */
+    --sidebar-active-text: #8ab4f8;
+}
+
+@layer base {
+    body {
+        background-color: var(--color-bg-body);
+        font-family: var(--font-sans);
+        color: var(--color-text-primary);
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+}
