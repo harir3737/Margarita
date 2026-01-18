@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaColumns, FaFolder, FaRegStickyNote, FaRegHeart, FaLink, FaBars, FaWallet } from 'react-icons/fa';
+import { FaColumns, FaRegStickyNote, FaRegHeart, FaLink, FaBars, FaWallet } from 'react-icons/fa';
 import { cn } from '../lib/utils';
 import { NavLink } from 'react-router-dom';
 
